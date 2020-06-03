@@ -1,4 +1,3 @@
-# Kafka Setup 
 
 There are two ways to setup kafka and zookeper in your local environment.
 
